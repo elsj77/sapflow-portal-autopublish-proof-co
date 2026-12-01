@@ -8,7 +8,8 @@
     "primary_color": "#1d4ed8",
     "accent_color": "#f97316",
     "support_email": "proof@autopublish-proof.test",
-    "support_phone": "(555) 018-2245"
+    "support_phone": "(555) 018-2245",
+    "tax_label": ""
   },
   "gate": {
     "url": "https://sincere-sap-flow-pro.base44.app/functions/portalGate",
